@@ -571,7 +571,7 @@ sequenceDiagram
   RewardSupplier ->>+ MintingCurve: yearly_mint
   MintingCurve ->> Staking: get_total_stake
   MintingCurve -->>- RewardSupplier: return yearly amount
-  RewardSupplier ->>- L1: send mint request
+  RewardSupplier ->> L1: send mint request
   deactivate Staking
 ```
 
