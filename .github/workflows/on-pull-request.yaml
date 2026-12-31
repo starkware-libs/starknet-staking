@@ -12,3 +12,17 @@ jobs:
 
   check_formatting:
     uses: ./.github/workflows/check_formatting.yaml
+
+  mermaid:
+    name: Mermaid diagrams parse
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check Mermaid diagrams
+        uses: jasonworden/mermaid-lint-action@ffa53876a81c77e956ebc74e7062bae3bf782faa # v1.10.0
